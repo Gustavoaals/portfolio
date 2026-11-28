@@ -11,7 +11,7 @@ h2{font-size:14px;color:#123a7a;margin-bottom:6px}
 h3{font-size:12.5px;color:#123a7a;margin-bottom:5px}
 p{line-height:1.55}
 ul{padding-left:18px;line-height:1.6}
-.tag{display:inline-block;font-size:10.5px;padding:2px 9px;border-radius:10px;background:#e4eefc;border:1px solid #a9c4ec;color:#173f7c}
+.tag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:10px;background:#e4eefc;border:1px solid #a9c4ec;color:#173f7c}
 
 /* Boas-vindas */
 .hero{display:flex;gap:20px;padding:24px 20px;min-height:100%;align-items:center;background:linear-gradient(#fff,#eef2f8)}
@@ -27,7 +27,7 @@ ul{padding-left:18px;line-height:1.6}
 /* Layout com barra lateral */
 .split{display:flex;min-height:100%}
 .sidebar{flex:none;width:158px;background:#dde3ec;border-right:1px solid #b4bcc8;padding:8px 0}
-.sidebar h4{font-size:10px;color:#6a7586;text-transform:uppercase;padding:6px 10px 3px}
+.sidebar h4{font-size:11px;color:#4f5b6c;text-transform:uppercase;padding:6px 10px 3px}
 .sidebar button{display:block;width:100%;text-align:left;border:0;background:none;padding:4px 10px 4px 16px;font-size:11.5px}
 .sidebar button[aria-pressed=true]{background:linear-gradient(#7ba9e6,#3d74c6);color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.4)}
 .content{flex:1;min-width:0;background:#fff}
@@ -36,7 +36,7 @@ ul{padding-left:18px;line-height:1.6}
 .job:nth-child(even){background:#f1f5fb}
 .job ul{padding-left:18px;line-height:1.6}
 .job header{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:5px}
-.job time{font-size:10.5px;background:#e6e6e6;border:1px solid #bbb;border-radius:10px;padding:2px 9px;height:max-content}
+.job time{font-size:11px;background:#e6e6e6;border:1px solid #bbb;border-radius:10px;padding:2px 9px;height:max-content}
 
 .files{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px;padding:12px}
 .file{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 3px;border-radius:6px}

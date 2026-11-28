@@ -11,7 +11,7 @@ document.addEventListener('click',e=>{
  const t=e.target.closest('[data-open],[data-photo],[data-copy],[data-action]');
  if(!t)return;
  if(t.dataset.photo)showPhoto(t.dataset.photo);
- else if(t.dataset.copy)copy(t.dataset.copy,`"${t.dataset.copy}" copiado!`);
+ else if(t.dataset.copy){e.preventDefault();copy(t.dataset.copy,`"${t.dataset.copy}" copiado!`)}
  else if(t.dataset.open){
   if(t.classList.contains('ditem')){t.classList.remove('bounce');void t.offsetWidth;t.classList.add('bounce')}
   if(t.dataset.open==='foto')showPhoto('eu');else openWin(t.dataset.open);
@@ -25,7 +25,7 @@ document.addEventListener('click',e=>{
  }
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('.menu.open'))closeMenus();else{const id=activeId();if(id)closeWin(id)}}});
-addEventListener('resize',()=>Object.values(wins).forEach(w=>{if(w.el.hidden){w.placed=false;w.zoomed=null}else if(!isMobile()){w.el.style.left=Math.min(w.el.offsetLeft,Math.max(8,innerWidth-120))+'px'}}));
+addEventListener('resize',()=>Object.values(wins).forEach(w=>{if(w.el.hidden){w.placed=false;w.zoomed=null}else if(w.zoomed&&!isMobile()){Object.assign(w.el.style,{left:'10px',top:'32px',width:(innerWidth-20)+'px',height:(innerHeight-108)+'px'})}else if(!isMobile()){w.el.style.left=Math.min(w.el.offsetLeft,Math.max(8,innerWidth-120))+'px'}}));
 
 /* ---------- Relógio e inicialização ---------- */
 function tick(){
