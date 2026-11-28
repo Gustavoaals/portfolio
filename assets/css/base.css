@@ -1,0 +1,16 @@
+:root{--f-body:Tahoma,sans-serif;--f-pixel:"VT323",monospace;--f-code:"Fira Code",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:var(--f-body);font-size:12px;color:#1d1d1f;user-select:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #6ab0ff;outline-offset:1px}
+[hidden]{display:none!important}
+.mono,.tag,.job time,.statusbar,#menubar .status,.skill-grid .box{font-family:var(--f-code)}
+[aria-label="Sobre mim"] .statusbar{font-family:var(--f-body)}
+.pixel,#app-name,.hero h1{font-family:var(--f-pixel);letter-spacing:.025em}
+#menubar #app-name{font-size:17px;text-transform:uppercase}
+.skill-grid li,.skill-grid h3{font-size:11px}
+
+/* ===== Papel de parede original ===== */
+#wallpaper{position:fixed;inset:0;z-index:-1;width:100%;height:100%}

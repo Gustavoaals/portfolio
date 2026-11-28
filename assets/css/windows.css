@@ -1,0 +1,16 @@
+/* ===== Janelas ===== */
+.win{position:fixed;display:flex;flex-direction:column;background:#ececec;border-radius:7px 7px 5px 5px;box-shadow:0 18px 45px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.35);min-width:300px;min-height:150px;animation:pop .18s ease-out}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
+.titlebar{height:24px;flex:none;display:flex;align-items:center;position:relative;padding:0 8px;border-radius:7px 7px 0 0;background:linear-gradient(#f2f2f2,#c4c4c4);border-bottom:1px solid #8a8a8a;cursor:grab;touch-action:none}
+.titlebar strong{position:absolute;left:70px;right:70px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;text-shadow:0 1px 0 #fff}
+.lights{display:flex;gap:8px;z-index:1}
+.lights button{width:13px;height:13px;border-radius:50%;border:1px solid rgba(0,0,0,.45);font-size:10px;line-height:10px;color:transparent;box-shadow:inset 0 -3px 4px rgba(255,255,255,.55),inset 0 2px 3px rgba(0,0,0,.25)}
+.lights:hover button,.lights button:focus-visible{color:rgba(0,0,0,.65)}
+.l-close{background:#f4605a}.l-min{background:#f8bd37}.l-zoom{background:#5fca45}
+.win:not(.active) .lights button{background:#cfcfcf}
+.win:not(.active) .titlebar{background:#e8e8e8}
+.win:not(.active) .titlebar strong{color:#808080}
+.body{flex:1;overflow:auto;background:#f4f4f4;user-select:text;overscroll-behavior:contain}
+.statusbar{flex:none;height:22px;display:flex;align-items:center;justify-content:center;font-size:10.5px;color:#333;background:linear-gradient(#d6d6d6,#bdbdbd);border-top:1px solid #8f8f8f;border-radius:0 0 5px 5px;padding:0 18px;white-space:nowrap;overflow:hidden}
+.grip{position:absolute;right:2px;bottom:2px;width:14px;height:14px;cursor:nwse-resize;touch-action:none;background:repeating-linear-gradient(135deg,transparent 0 2px,#777 2px 3px)}
+.grip{clip-path:polygon(100% 0,100% 100%,0 100%)}

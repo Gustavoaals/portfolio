@@ -1,0 +1,23 @@
+/* ===== Dock ===== */
+#dock-wrap{position:fixed;left:0;right:0;bottom:4px;z-index:8000;display:flex;justify-content:center;pointer-events:none}
+#dock{pointer-events:auto;display:flex;align-items:flex-end;gap:4px;padding:5px 12px 7px;position:relative;max-width:calc(100% - 12px)}
+#dock::before{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;background:linear-gradient(rgba(255,255,255,.22),rgba(255,255,255,.5));border:1px solid rgba(255,255,255,.65);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:perspective(200px) rotateX(24deg);transform-origin:bottom}
+.ditem{position:relative;width:50px;height:54px;flex:0 1 50px;min-width:0;background:none;border:0;display:flex;align-items:flex-end;justify-content:center;transition:flex-basis .12s,width .12s,height .12s}
+.ditem svg{width:100%;height:auto;max-height:100%;filter:drop-shadow(0 3px 2px rgba(0,0,0,.35));-webkit-box-reflect:below -1px linear-gradient(transparent 68%,rgba(0,0,0,.28))}
+.ditem .tip{display:none;position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:rgba(0,0,0,.75);color:#fff;font-size:12px;font-weight:bold;padding:3px 10px;border-radius:10px;white-space:nowrap}
+.ditem:hover .tip,.ditem:focus-visible .tip{display:block}
+.ditem.running::after{content:"";position:absolute;bottom:-5px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#bfe6ff;box-shadow:0 0 5px 2px #5bb8ff}
+.dsep{width:1px;height:42px;background:rgba(255,255,255,.7);margin:0 4px;position:relative}
+@media (hover:hover) and (min-width:760px){
+ .ditem:hover{flex-basis:70px;width:70px;height:74px}
+ .ditem:has(+ .ditem:hover),.ditem:hover + .ditem{flex-basis:60px;width:60px;height:64px}
+}
+.bounce svg{animation:bounce .45s ease 2}
+@keyframes bounce{50%{transform:translateY(-16px)}}
+
+/* ===== Avisos e inicialização ===== */
+#toast{position:fixed;top:34px;left:50%;transform:translateX(-50%);z-index:9500;background:rgba(25,25,28,.9);color:#fff;padding:8px 16px;border-radius:8px;max-width:90%;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+#boot{position:fixed;inset:0;z-index:10000;background:#bfc1c4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;cursor:pointer;transition:opacity .4s}
+#boot.done{opacity:0;pointer-events:none}
+.spinner{width:30px;height:30px;border-radius:50%;background:conic-gradient(#555,transparent);-webkit-mask:radial-gradient(circle,transparent 9px,#000 10px);mask:radial-gradient(circle,transparent 9px,#000 10px);animation:spin 1s steps(12) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}

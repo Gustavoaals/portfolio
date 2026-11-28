@@ -1,0 +1,24 @@
+/* ===== Celular ===== */
+@media (max-width:759px){
+ .menu.wide,.status .loc{display:none}
+ .menu>button{padding:0 7px}
+ .menu:nth-child(n+3) .drop{left:auto;right:-60px}
+ #desktop-icons{left:8px;right:8px;flex-direction:row;flex-wrap:wrap;align-content:flex-start;justify-content:flex-end}
+ .dicon{width:80px}
+ .win{left:4px!important;right:4px;top:30px!important;width:auto!important;height:calc(100% - 104px)!important;min-width:0}
+ .grip{display:none}
+ .titlebar{height:32px;cursor:default}
+ .lights button{width:16px;height:16px}
+ .l-zoom{display:none}
+ .hero{flex-direction:column;justify-content:center;text-align:center}
+ .hero .row{justify-content:center}
+ .split{flex-direction:column}
+ .sidebar{width:auto;display:flex;overflow-x:auto;flex:none;padding:4px;border-right:0;border-bottom:1px solid #b4bcc8}
+ .sidebar h4{display:none}
+ .sidebar button{width:auto;white-space:nowrap;padding:5px 10px;border-radius:10px}
+ .mailgrid{grid-template-columns:1fr}
+ .mailgrid form{order:-1}
+ #dock{gap:2px;padding:4px 6px 6px}
+ .dsep{margin:0 2px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
