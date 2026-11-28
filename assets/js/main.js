@@ -1,0 +1,1 @@
+(function(){'use strict';const c=document.getElementById('clock'),y=document.getElementById('year');function tick(){if(c)c.textContent=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}tick();window.setInterval(tick,30000);if(y)y.textContent=new Date().getFullYear();})();
